@@ -1,9 +1,8 @@
-### Hi there 😊, I'm  Al-Amin
+### Assalamu alaikum 😊, I'm  Al-Amin
 #### Full Stack Developer
 
 
-I am a graduate student in Computer and Engineering from Dhaka International University. Passionate and motivated Fresher Full-Stack Developer with a strong foundation in HTML, CSS, JavaScript, React JS, Redux, Express JS, Next JS TypeScript, Node JS, MongoDB, PostgreSQL and SQL. Eager to contribute my creativity and problem-solving abilities to create engaging and user-friendly web experiences. Committed to continuous learning and staying up-to-date with the latest industry trends and technologies. Seeking opportunities to collaborate with talented teams and make a meaningful impact in the world of web development. Open to internships, freelance projects, and entry-level positions. Let's connect and explore how we can bring ideas to life!
-
+Full-Stack Developer (React, React Native, Next.js, TypeScript, Node.js) with a passion for building scalable and user-friendly web and mobile apps. Always exploring, learning, and creating.
 Skills: HTML / CSS/ JS / TypeScript / REACT / Next JS / Redux / MongoDB / Node JS / SQL / NoSQL
 
 - 🔭 I’m currently working on Backend Developer
