@@ -6,8 +6,8 @@ Full-Stack Developer (React, React Native, Next.js, TypeScript, Node.js) with a 
 Skills: HTML / CSS/ JS / TypeScript / REACT / Next JS / Redux / MongoDB / Node JS / SQL / NoSQL
 
 - 🔭 I’m currently working on Backend Developer
-- 🌱 I’m currently learning Web Technology 
-- 💬 Ask me about Web Application 
+- 🌱 I’m currently learning app Technology 
+- 💬 Ask me about app & Web Application 
 - 📫 How to reach me: Pls-01919123903
   <h3 align="left">Connect with me:</h3>
 <p align="left">
