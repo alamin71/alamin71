@@ -1,34 +1,94 @@
-### Assalamu alaikum 😊, I'm  Al-Amin
-#### Full Stack Developer
+<h1 align="center">Hi there, I'm Al-Amin 👋</h1>
+<h3 align="center">Fullstack / Backend Developer | Building scalable web & mobile products</h3>
 
-
-Full-Stack Developer (React, React Native, Next.js, TypeScript, Node.js) with a passion for building scalable and user-friendly web and mobile apps. Always exploring, learning, and creating.
-Skills: HTML / CSS/ JS / TypeScript / REACT / Next JS / Redux / MongoDB / Node JS / SQL / NoSQL
-
-- 🔭 I’m currently working on Backend Developer
-- 🌱 I’m currently learning app Technology 
-- 💬 Ask me about app & Web Application 
-- 📫 How to reach me: Pls-01919123903
-  <h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA8F5&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%7C+Node.js+%2B+TypeScript;Building+with+Next.js%2C+PostgreSQL%2C+Prisma;500%2B+freelance+projects+delivered;Competitive+Programmer+on+Codeforces" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>  </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
+### 🧑‍💻 About Me
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/alamin71) [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/25234892/al-amin)  
+- 🔭 Currently building **production backend systems** with Node.js, TypeScript & Prisma
+- 🌱 Expanding into **AI/ML backends** — learning Python, FastAPI, RAG pipelines & LLM integration
+- 💼 **100+ freelance projects delivered**, primarily on Fiverr and Upwork, across web & mobile
+- 🚀 Building a **SaaS startup** — freelancer & client management tool for the Bangladesh market
+- 🏆 Competitive programmer on **Codeforces** — solving algorithmic problems regularly
+- 💬 Ask me about **Next.js, Node.js APIs, MongoDB/PostgreSQL, or React Native**
+- 📫 Reach me: **[LinkedIn](https://www.linkedin.com/in/al-amin1001/) · [Email](mailto:alamin50cse.miu@gmail.com)**
 
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
+---
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=alamin71)](https://github.com/ryo-ma/github-profile-trophy)
+### 🛠️ Tech Stack
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alamin71)](https://github.com/anuraghazra/github-readme-stats)
+**Languages**
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=alamin71&show_icons=true&count_private=true)  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,html,css" />
+</p>
 
-![GitHub metrics](https://metrics.lecoq.io/alamin71)  
+**Frontend**
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=alamin71)  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" />
+</p>
 
+**Backend & Databases**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,mysql" />
+</p>
+
+**Tools & Platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,nginx,git,github,postman,figma" />
+</p>
+
+**Currently Learning**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alamin71&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&cache_seconds=1800" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alamin71&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=alamin71&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 🏆 Competitive Programming
+
+<p align="center">
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=alamin_01&theme=dark" />
+</p>
+
+<p align="left">
+  <a href="https://www.codechef.com/users/alamin_01" target="_blank">
+    <img src="https://img.shields.io/badge/CodeChef-alamin__01-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/★★-2%20Star-blue?style=for-the-badge" />
+</p>
+
+---
+
+### 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/alamin71" target="_blank"><img src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="https://stackoverflow.com/users/25234892/al-amin" target="_blank"><img src="https://skillicons.dev/icons?i=stackoverflow" /></a>
+  <a href="https://www.linkedin.com/in/al-amin1001/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+</p>
+
+<p align="center">
+  <i>⭐️ Thanks for visiting my profile — feel free to check out my pinned repositories below!</i>
+</p>
