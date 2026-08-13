@@ -2,7 +2,7 @@
 <h3 align="center">Fullstack / Backend Developer | Building scalable web & mobile products</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA8F5&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%7C+Node.js+%2B+TypeScript;Building+with+Next.js%2C+PostgreSQL%2C+Prisma;500%2B+freelance+projects+delivered;Competitive+Programmer+on+Codeforces" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA8F5&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%7C+Node.js+%2B+TypeScript;Building+with+Next.js%2C+PostgreSQL%2C+Prisma;100%2B+freelance+projects+delivered;Competitive+Programmer+on+Codeforces" alt="Typing SVG" />
 </p>
 
 ---
@@ -14,7 +14,7 @@
 - 💼 **100+ freelance projects delivered**, primarily on Fiverr and Upwork, across web & mobile
 - 🚀 Building a **SaaS startup** — freelancer & client management tool for the Bangladesh market
 - 🏆 Competitive programmer on **Codeforces** — solving algorithmic problems regularly
-- 💬 Ask me about **Next.js, Node.js APIs, MongoDB/PostgreSQL, or React Native**
+- 💬 Ask me about **Next.js, Node.js APIs, MongoDB/PostgreSQL**
 - 📫 Reach me: **[LinkedIn](https://www.linkedin.com/in/al-amin1001/) · [Email](mailto:alamin50cse.miu@gmail.com)**
 
 ---
@@ -43,6 +43,7 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws,nginx,git,github,postman,figma" />
+  <img width="48" height="48" src="https://api.iconify.design/logos/apidog-icon.svg" />
 </p>
 
 **Currently Learning**
@@ -56,27 +57,33 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alamin71&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&cache_seconds=1800" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alamin71&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=alamin71&show_icons=true&hide_border=false&border_color=e4e2e2" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=alamin71&theme=tokyonight&hide_border=true" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alamin71&layout=compact&hide_border=false&border_color=e4e2e2" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=alamin71&hide_border=false&border=e4e2e2" />
 </p>
 
 ---
 
 ### 🏆 Competitive Programming
 
+**Codeforces** — [@alamin_01](https://codeforces.com/profile/alamin_01)
+
 <p align="center">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=alamin_01&theme=dark" />
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=alamin_01" />
 </p>
 
-<p align="left">
-  <a href="https://www.codechef.com/users/alamin_01" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-alamin__01-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/★★-2%20Star-blue?style=for-the-badge" />
+**CodeChef** — [@alamin_01](https://www.codechef.com/users/alamin_01)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rating-1403-orange?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Stars-★★-blue?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Problems%20Solved-33-yellow?style=for-the-badge&labelColor=1a1a1a" />
 </p>
 
 ---
