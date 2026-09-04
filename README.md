@@ -81,8 +81,8 @@
 **CodeChef** — [@alamin_01](https://www.codechef.com/users/alamin_01)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rating-1589-orange?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1a1a" />
-  <img src="https://img.shields.io/badge/Stars-★★-blue?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Rating-1614-orange?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/Stars-★★★-blue?style=for-the-badge&labelColor=1a1a1a" />
   <img src="https://img.shields.io/badge/Problems%20Solved-33-yellow?style=for-the-badge&labelColor=1a1a1a" />
 </p>
 
