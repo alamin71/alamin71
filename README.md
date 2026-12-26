@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Al-Amin 👋</h1>
-<h3 align="center">Fullstack / Backend Developer | Building scalable web & mobile products</h3>
+<h3 align="center">Fullstack / Backend Engineer| Building scalable web & mobile products</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA8F5&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%7C+Node.js+%2B+TypeScript;Building+with+Next.js%2C+PostgreSQL%2C+Prisma;100%2B+freelance+projects+delivered;Competitive+Programmer+on+Codeforces" alt="Typing SVG" />
