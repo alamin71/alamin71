@@ -11,7 +11,7 @@
 
 - 🔭 Currently building **production backend systems** with Node.js, TypeScript & Prisma
 - 🌱 Expanding into **AI/ML backends** — learning Python, FastAPI, RAG pipelines & LLM integration
-- 💼 **100+ freelance projects delivered**, primarily on Fiverr and Upwork, across web & mobile
+- 💼 **50th + freelance projects delivered**, primarily on Fiverr and Upwork, across web & mobile
 - 🚀 Building a **SaaS startup** — freelancer & client management tool for the Bangladesh market
 - 🏆 Competitive programmer on **Codeforces** — solving algorithmic problems regularly
 - 💬 Ask me about **Next.js, Node.js APIs, MongoDB/PostgreSQL**
