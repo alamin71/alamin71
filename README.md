@@ -9,7 +9,7 @@
 
 ### 🧑‍💻 About Me
 
-- 🔭 Currently building **production backend systems** with Node.js, TypeScript & Prisma
+- 🔭 Currently building **production backend systems** with Node.js, express js ,TypeScript & Prisma
 - 🌱 Expanding into **AI/ML backends** — learning Python, FastAPI, RAG pipelines & LLM integration
 - 💼 **50th + freelance projects delivered**, primarily on Fiverr and Upwork, across web & mobile
 - 🚀 Building a **SaaS startup** — freelancer & client management tool for the Bangladesh market
