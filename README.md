@@ -1,4 +1,4 @@
-<h1 align="center">Assalamu alaikum, I'm Al-Amin 👋</h1>
+<h1 align="center">Hi There, I'm Al-Amin 👋</h1>
 <h3 align="center">Fullstack Developer/ Backend Engineer| Building scalable web & mobile products</h3>
 
 <p align="center">
